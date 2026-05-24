@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Server/">
+    <Project Path="EMS.WCF/EMS.WCF.csproj" Id="54692b57-35aa-4b10-b546-1dba4ffd335c" />
+  </Folder>
+  <Folder Name="/Server/BAL/">
+    <Project Path="EMS.BAL/EMS.BAL.csproj" Id="157fd17b-2acd-4249-827d-84ebc06c26b0" />
+  </Folder>
+  <Folder Name="/Server/Data/">
+    <Project Path="EMS.DAL/EMS.DAL.csproj" Id="ae3e7d06-ceae-431b-a1ca-4f8aa6b8ef43" />
+  </Folder>
+  <Folder Name="/Server/Models/">
+    <Project Path="EMS.Models/EMS.Models.csproj" Id="a25d676f-a0d1-49eb-adcb-e8465a9f6623" />
+  </Folder>
+  <Folder Name="/Web/">
+    <Project Path="EMS.UI/EMS.UI.csproj" Id="7ea442bb-0347-4c3e-97b2-d169fdd774f5" />
+  </Folder>
+</Solution>
